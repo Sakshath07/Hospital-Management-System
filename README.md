@@ -1,2 +1,12 @@
-# Hospital-Management-System
-A static HTML-CSS website that provides hospital services, doctor details, fees, health articles, and an appointment form. It offers a simple, fast, and user-friendly platform for patients to access essential healthcare information easily.
+# Healthcare Information Website
+
+A static healthcare website developed using HTML and CSS to provide information about doctors, services, fees, health articles, and appointment booking. It focuses on offering a clean, user-friendly interface that helps patients easily access essential healthcare details.
+
+## Features
+- Service and doctor information pages
+- Health articles and benefits
+- Appointment form (static)
+- Fast and responsive design
+
+## Tech Stack
+HTML • CSS
